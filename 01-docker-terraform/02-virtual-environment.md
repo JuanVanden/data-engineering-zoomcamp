@@ -82,6 +82,7 @@ uv run which python  # Python in the virtual environment
 uv run python -V
 
 which python        # System Python
+    # en windows es: Get-Command python
 python -V
 ```
 

@@ -128,8 +128,10 @@ Let's create some data in `test`:
 ```bash
 mkdir test
 cd test
-touch file1.txt file2.txt file3.txt
+touch file1.txt file2.txt file3.txt 
+    // para windows: New-Item file1.txt, file2.txt, file3.txt -ItemType File
 echo "Hello from host" > file1.txt
+    // para windows: "Hello from host" > file1.txt
 cd ..
 ```
 
@@ -162,6 +164,15 @@ docker run -it \
     -v $(pwd)/test:/app/test \
     --entrypoint=bash \
     python:3.9.16-slim
+```
+
+```bash para windows:
+docker run -it `
+    --rm `
+    -v "${PWD}/test:/app/test" `
+    --entrypoint=bash `
+    python:3.9.16-slim
+
 ```
 
 Inside the container, run:
