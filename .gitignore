@@ -18,3 +18,5 @@ serving_dir
 *.csv
 *.duckdb
 .venv/
+# Test files
+01-docker-terraform/test/*.txt
