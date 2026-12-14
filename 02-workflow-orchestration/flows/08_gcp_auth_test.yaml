@@ -1,0 +1,10 @@
+id: 08_gcp_auth_test
+namespace: zoomcamp
+
+tasks:
+  - id: test_bigquery
+    type: io.kestra.plugin.gcp.bigquery.Query
+    projectId: project-de97ed20-c9f5-444f-b05
+    fetchType: FETCH_ONE
+    sql: |
+      SELECT 1 AS resultado
